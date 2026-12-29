@@ -1,0 +1,11 @@
+email,received,days_after_preprint,journal,sender_domain,journal_subject,outside_subject,names_preprint,deadline_days,publisher_group
+1,2026-12-22,5,J1,S1,Sexual and reproductive health,yes,yes,,G1
+2,2026-12-22,5,J2,S2,Multidisciplinary,no,no,,
+3,2026-12-22,5,J3,S3,Electrical engineering,no,yes,,
+4,2026-12-23,6,J4,S4,Pharmacy,yes,yes,5,
+5,2026-12-23,6,J5,S5,Forestry,yes,yes,,G1
+6,2026-12-23,6,J2,S2,Multidisciplinary,no,no,,
+7,2026-12-23,6,J6,S1,Cardiology,yes,yes,14,G1
+8,2026-12-24,7,J7,S6,Engineering,no,yes,,
+9,2026-12-24,7,J8,S7,Engineering education,no,yes,14,G1
+10,2026-12-24,7,J6,S8,Cardiology,yes,yes,13,G1
